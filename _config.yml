@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : null
 title_separator          : 
 name                     : &name "Jonas Conneryd"
-description              : &description "PhD student in proof complexity at Lund University and University of Copenhagen."
+description              : &description "Postdoctoral researcher at University of Oxford."
 url                      : https://jonascon.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "jonascon/jonascon.github.io"
@@ -82,10 +82,10 @@ analytics:
 author:
   name             : "Jonas Conneryd"
   avatar           : "Jonas Conneryd (square, big).jpeg"
-  bio              : "PhD student in proof complexity at Lund University."
+  bio              : "Postdoctoral researcher at University of Oxford."
   location         : 
-  employer         : "Lund University, Sweden"
-  email            : "jonas.conneryd@cs.lth.se"
+  employer         : "University of Oxford"
+  email            : "jonas.conneryd@cs.ox.ac.uk"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
